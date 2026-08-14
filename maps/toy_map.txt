@@ -1,0 +1,19 @@
+#######
+#C.K.R#
+#.....#
+#$b..U#
+#.....#
+#T.S.B#
+#######
+
+SWITCH: turn=999 duration=1
+
+ORDERS:
+start=1 duration=99 required=ONIONS reward=75 penalty=0
+start=1 duration=99 required=ONIONS reward=75 penalty=0
+start=1 duration=99 required=ONIONS reward=75 penalty=0
+start=1 duration=99 required=ONIONS reward=75 penalty=0
+start=1 duration=99 required=ONIONS reward=75 penalty=0
+start=1 duration=99 required=ONIONS reward=75 penalty=0
+start=1 duration=99 required=ONIONS reward=75 penalty=0
+start=1 duration=99 required=ONIONS reward=75 penalty=0

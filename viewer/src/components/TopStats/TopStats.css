@@ -1,0 +1,83 @@
+.top-stats-container {
+  width: calc(100% - 20px);
+  height: 100%;
+  display: flex;
+  background-color: rgba(0, 0, 0, 0.8);
+  margin: 10px;
+  gap: 20px;
+}
+
+/* Team Section */
+.team-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.team-section-red {
+  background-color: rgba(143, 52, 65, 0.2);
+  border: 2px solid #8F3441;
+}
+
+.team-section-blue {
+  background-color: rgba(46, 106, 166, 0.2);
+  border: 2px solid #2E6AA6;
+}
+
+/* Team Header */
+.team-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #444;
+}
+
+.team-name {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0;
+  color: #fff;
+}
+
+.team-money {
+  font-size: 20px;
+  font-weight: bold;
+  color: #4ade80;
+}
+
+/* Orders Container */
+.orders-container {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding: 5px;
+  width: calc(50vw - 60px);
+  flex: 1;
+}
+
+.orders-container::-webkit-scrollbar {
+  display: none;
+}
+
+/* Scrollbar styling */
+.orders-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.orders-container::-webkit-scrollbar-track {
+  background: #1a1a1a;
+  border-radius: 4px;
+}
+
+.orders-container::-webkit-scrollbar-thumb {
+  background: #444;
+  border-radius: 4px;
+}
+
+.orders-container::-webkit-scrollbar-thumb:hover {
+  background: #666;
+}
